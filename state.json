@@ -24,7 +24,7 @@
         }
       },
       "unknownSizes": [],
-      "error": null,
+      "error": "HTTP 401",
       "lastChangeAt": "2026-09-28T15:29:02.850Z"
     },
     "yap3m58z": {
@@ -51,7 +51,7 @@
         }
       },
       "unknownSizes": [],
-      "error": null,
+      "error": "HTTP 401",
       "lastChangeAt": "2026-10-28T07:23:20.818Z"
     }
   }
